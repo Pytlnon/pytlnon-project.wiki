@@ -1,0 +1,1 @@
+# Pytlnon的wikis,输入的网址<https://pytlnon.github.io/meme-introduction/>xxx 将会自动跳转到[这里的wiki](https://github.com/Pytlnon/pytlnon-project/wiki)。
